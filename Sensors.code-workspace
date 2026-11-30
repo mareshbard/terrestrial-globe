@@ -1,0 +1,18 @@
+{
+	"folders": [
+		{
+			"path": "../../../../CSS"
+		},
+		{
+			"name": "SensoresPoC",
+			"path": "."
+		},
+		{
+			"name": "ESP32-Painel-Presenca-Main",
+			"path": "../../../ESP32-Painel-Presenca-Main"
+		}
+	],
+	"settings": {
+		"git.ignoreLimitWarning": true
+	}
+}
